@@ -1,0 +1,35 @@
+<div class="container mt-4">
+  <h2>Edit Census</h2>
+  <form [formGroup]="censusForm" (ngSubmit)="onSubmit()">
+    <div class="mb-3">
+      <label>Street</label>
+      <input type="text" class="form-control" formControlName="street">
+    </div>
+    <div class="mb-3">
+      <label>City</label>
+      <input type="text" class="form-control" formControlName="city">
+    </div>
+    <div class="mb-3">
+      <label>State</label>
+      <input type="text" class="form-control" formControlName="state">
+    </div>
+    <div class="mb-3">
+      <label>Zip</label>
+      <input type="text" class="form-control" formControlName="zipCode">
+    </div>
+    <div class="mb-3">
+      <label>Number of People at Address</label>
+      <input type="number" class="form-control" formControlName="numberOfPeople">
+    </div>
+    <div class="mb-3">
+      <label>Year</label>
+      <input type="number" class="form-control" formControlName="year">
+    </div>
+    <div class="mb-3">
+      <label>Census Taker</label>
+      <input type="text" class="form-control" formControlName="censusTaker">
+    </div>
+    <button type="submit" class="btn btn-primary">Update</button>
+    <a routerLink="/census-list" class="btn btn-secondary ms-2">Cancel</a>
+  </form>
+</div>

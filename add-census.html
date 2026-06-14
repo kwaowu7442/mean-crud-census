@@ -1,0 +1,34 @@
+<div class="container mt-4">
+  <h2>Add New Census</h2>
+  <form [formGroup]="censusForm" (ngSubmit)="onSubmit()">
+    <div class="mb-3">
+      <label>Street</label>
+      <input type="text" class="form-control" formControlName="street" placeholder="e.g. 30 County Road 10">
+    </div>
+    <div class="mb-3">
+      <label>City</label>
+      <input type="text" class="form-control" formControlName="city" placeholder="e.g. Grand Junction">
+    </div>
+    <div class="mb-3">
+      <label>State</label>
+      <input type="text" class="form-control" formControlName="state" placeholder="e.g. CO">
+    </div>
+    <div class="mb-3">
+      <label>Zip</label>
+      <input type="text" class="form-control" formControlName="zipCode" placeholder="e.g. 55111">
+    </div>
+    <div class="mb-3">
+      <label>Number of People at Address</label>
+      <input type="number" class="form-control" formControlName="numberOfPeople" placeholder="e.g. 3">
+    </div>
+    <div class="mb-3">
+      <label>Year</label>
+      <input type="number" class="form-control" formControlName="year" placeholder="e.g. 2019">
+    </div>
+    <div class="mb-3">
+      <label>Census Taker</label>
+      <input type="text" class="form-control" formControlName="censusTaker" placeholder="e.g. Judy">
+    </div>
+    <button type="submit" class="btn btn-success">Save</button>
+  </form>
+</div>
